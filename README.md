@@ -38,13 +38,13 @@
 ## Progress so far
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=rdanusjr-glitch&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274934364%3Fv%3D4" alt="rdanusjr-glitch stats visual" />
+  <img src="https://www.gitskins.com/api/section/stats?username=rdanusjr-glitch&theme=neon&v=2&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274934364%3Fv%3D4" alt="rdanusjr-glitch stats visual" />
 </p>
 
 ## Contribution activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=rdanusjr-glitch&theme=neon" alt="rdanusjr-glitch contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=rdanusjr-glitch&theme=neon&v=2" alt="rdanusjr-glitch contribution activity" />
 </p>
 
 ## Say hello
