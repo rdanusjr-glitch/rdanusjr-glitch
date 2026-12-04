@@ -14,26 +14,26 @@
 
 ## Tools I'm practicing
 
-| | Tool | What I use it for |
-|---|---|---|
-| 🤖 | **Claude Code** | Building every project, with custom skills and several sessions at once |
-| 🧠 | **Obsidian** | My second brain: a vault of notes that my AI sessions read as memory |
-| 📚 | **mindcorpus** | A dated record of my AI conversations, searchable by any assistant |
-| 🐋 | **Orca** | Running agents in parallel worktrees and bots |
-| 🎙️ | **ElevenLabs** | AI voices, like the reminder calls in Ya Toca |
-| 🎨 | **Figma · Canva · Blender** | Design, visuals and 3D |
+| Tool | What I use it for |
+|---|---|
+| **Claude Code** | Building every project, with custom skills and several sessions at once |
+| **Obsidian** | My second brain: a vault of notes that my AI sessions read as memory |
+| **mindcorpus** | A dated record of my AI conversations, searchable by any assistant |
+| **Orca** | Running agents in parallel worktrees and bots |
+| **ElevenLabs** | AI voices, like the reminder calls in Ya Toca |
+| **Figma · Canva · Blender** | Design, visuals and 3D |
 
 ## Projects in progress
 
 | Project | What it is |
 |---|---|
-| ⛏️ **[Relevo](https://rlevo.cl)** | Who can go up to the mine on Monday, and who replaces them if not. 🥉 3rd place, Mining track, Hackatón Construyendo Futuro 2026 (FCFM, Universidad de Chile). Built with Léopold Sorel |
-| 🌍 **Markov FC** | My team's work for the Economics World Cup 2026 final: a cost model and strategy optimizer for a national defence case |
-| 📞 **Ya Toca** | AI voice calls in Spanish that remind older adults in Chile to take their medication, and let their family know |
-| 📈 **RiskLens** | Autonomous paper-trading agent: reads market news, computes risk metrics and lets Claude decide buy, sell or hold |
-| ♞ **Chess Grove** | My chess training site: play vs. AI with a coach that explains every mistake, and review chess.com games |
-| 🧶 **Inventario Tañi** | Inventory and sales app for Fundación Tañi, a workshop that employs adults with cognitive disabilities |
-| 🦾 **Jarvis FitnessHub** | A local J.A.R.V.I.S.-style health dashboard built from my Garmin, workout and nutrition data |
+| **[Relevo](https://rlevo.cl)** | Who can go up to the mine on Monday, and who replaces them if not. 3rd place, Mining track, Hackatón Construyendo Futuro 2026 (FCFM, Universidad de Chile). Built with Léopold Sorel |
+| **Markov FC** | My team's work for the Economics World Cup 2026 final: a cost model and strategy optimizer for a national defence case |
+| **Ya Toca** | AI voice calls in Spanish that remind older adults in Chile to take their medication, and let their family know |
+| **RiskLens** | Autonomous paper-trading agent: reads market news, computes risk metrics and lets Claude decide buy, sell or hold |
+| **Chess Grove** | My chess training site: play vs. AI with a coach that explains every mistake, and review chess.com games |
+| **Inventario Tañi** | Inventory and sales app for Fundación Tañi, a workshop that employs adults with cognitive disabilities |
+| **Jarvis FitnessHub** | A local J.A.R.V.I.S.-style health dashboard built from my Garmin, workout and nutrition data |
 
 ## Progress so far
 
