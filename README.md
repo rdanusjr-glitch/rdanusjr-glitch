@@ -28,6 +28,7 @@
 | Project | What it is |
 |---|---|
 | **[Relevo](https://rlevo.cl)** | Who can go up to the mine on Monday, and who replaces them if not. 3rd place, Mining track, Hackatón Construyendo Futuro 2026 (FCFM, Universidad de Chile). Built with Léopold Sorel |
+| **[Regroup](https://regroup.cl)** | My summer internship at Regroup: an Obsidian knowledge base, Orca bots for research and coaching, and a weekly trend radar |
 | **Markov FC** | My team's work for the Economics World Cup 2026 final: a cost model and strategy optimizer for a national defence case |
 | **Ya Toca** | AI voice calls in Spanish that remind older adults in Chile to take their medication, and let their family know |
 | **RiskLens** | Autonomous paper-trading agent: reads market news, computes risk metrics and lets Claude decide buy, sell or hold |
